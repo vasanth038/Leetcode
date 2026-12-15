@@ -852,4 +852,8 @@ Problem-specific files
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/vasanth038/Leetcode/tree/master/0069-sqrtx) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/vasanth038/Leetcode/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
